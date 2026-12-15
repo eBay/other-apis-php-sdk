@@ -26,6 +26,7 @@ final class OtherApisConfiguration
         'api.sandbox.ebay.com',
         'apiz.ebay.com',
         'apiz.sandbox.ebay.com',
+        'graphqlapi.sandbox.ebay.com',
     ];
 
     /** Hosts that may use plain http, for example a local mock server. They must still be allowed hosts. */
@@ -44,6 +45,7 @@ final class OtherApisConfiguration
         public readonly string $internationalShippingBaseUrl = 'https://api.ebay.com/sell/edelivery_international_shipping/v1',
         public readonly string $translationBaseUrl = 'https://api.ebay.com/commerce/translation/v1_beta',
         public readonly string $veroApiV2BaseUrl = 'https://api.ebay.com/commerce/vero/v2',
+        public readonly string $graphQLBaseUrl = 'https://api.ebay.com/graphql',
         public readonly ?string $accessToken = null,
         public readonly bool $diagnosticLogging = false,
         public readonly array $allowedHosts = [],
@@ -54,6 +56,7 @@ final class OtherApisConfiguration
             'internationalShippingBaseUrl' => $this->internationalShippingBaseUrl,
             'translationBaseUrl' => $this->translationBaseUrl,
             'veroApiV2BaseUrl' => $this->veroApiV2BaseUrl,
+            'graphQLBaseUrl' => $this->graphQLBaseUrl,
         ] as $name => $url) {
             $problem = self::untrustedReason($url, $this->getAllowedHosts());
             if ($problem !== null) {
