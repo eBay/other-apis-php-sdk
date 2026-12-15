@@ -1,5 +1,16 @@
 # ChangeLog
 
+## 0.4.0 (12/15/2026)
+
+### Added
+
+- The `user` GraphQL operation, moved here from the Account Management SDK, as `OtherApisClient->graphQL->user()`. `OtherApisConfiguration` gains `graphQLBaseUrl`, which defaults to `https://api.ebay.com/graphql`.
+
+- The following operations were added to `OtherApisGraphQLClient`:
+  - `user`
+- The following members were added to `OtherApisClient`:
+  - `$graphQL`
+
 ## 0.3.1 (12/11/2026)
 
 ### Security

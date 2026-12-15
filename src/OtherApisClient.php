@@ -18,6 +18,8 @@ declare(strict_types=1);
 
 namespace EBay\OtherApis;
 
+use EBay\OtherApis\Clients\GraphQL\DynamicGraphQLClient;
+use EBay\OtherApis\Clients\GraphQL\OtherApisGraphQLClient;
 use EBay\OtherApis\Clients\Rest\IdentityClient;
 use EBay\OtherApis\Clients\Rest\InternationalShippingClient;
 use EBay\OtherApis\Clients\Rest\TranslationClient;
@@ -37,6 +39,7 @@ final class OtherApisClient
     public readonly InternationalShippingClient $internationalShipping;
     public readonly TranslationClient $translation;
     public readonly VeroApiV2Client $veroApiV2;
+    public readonly OtherApisGraphQLClient $graphQL;
 
     public function __construct(
         OtherApisConfiguration $config,
@@ -48,6 +51,10 @@ final class OtherApisClient
         $this->internationalShipping = new InternationalShippingClient($guzzle, $config);
         $this->translation = new TranslationClient($guzzle, $config);
         $this->veroApiV2 = new VeroApiV2Client($guzzle, $config);
+
+        $this->graphQL = new OtherApisGraphQLClient(
+            new DynamicGraphQLClient($guzzle, $config)
+        );
     }
 
     /**
