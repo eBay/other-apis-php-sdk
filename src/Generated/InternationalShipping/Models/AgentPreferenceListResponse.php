@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type defines the fields that describe a EU AR agents preferences.
+ * This type defines the fields that describe an EU AR agent's preferences.
 */
 class AgentPreferenceListResponse implements AdditionalDataHolder, Parsable 
 {

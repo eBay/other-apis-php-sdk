@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type defines the response container of the <b>getbatteryQualifications</b> method.
+ * This type defines the response container of the <b>getBatteryQualifications</b> method.
 */
 class GetBatteryQualListResponses implements AdditionalDataHolder, Parsable 
 {

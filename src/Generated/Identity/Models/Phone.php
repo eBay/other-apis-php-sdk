@@ -32,7 +32,7 @@ class Phone implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $countryCode The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard of the country to which the phone number belongs.
+     * @var string|null $countryCode The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard code of the country to which the phone number belongs.
     */
     private ?string $countryCode = null;
     
@@ -71,7 +71,7 @@ class Phone implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the countryCode property value. The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard of the country to which the phone number belongs.
+     * Gets the countryCode property value. The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard code of the country to which the phone number belongs.
      * @return string|null
     */
     public function getCountryCode(): ?string {
@@ -127,7 +127,7 @@ class Phone implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the countryCode property value. The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard of the country to which the phone number belongs.
+     * Sets the countryCode property value. The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard code of the country to which the phone number belongs.
      * @param string|null $value Value to set for the countryCode property.
     */
     public function setCountryCode(?string $value): void {

@@ -38,7 +38,7 @@ class AddComplaintRequestData implements AdditionalDataHolder, Parsable
     private ?array $affectedPackages = null;
     
     /**
-     * @var string|null $complaintDate The date in which the issue associated with the complaint occurred.<br><br><b>Format:</b> <code>YYYY-MM-DDTHH:MM:SS.SSSZ</code> 
+     * @var string|null $complaintDate The date on which the issue associated with the complaint occurred.<br><br><b>Format:</b> <code>YYYY-MM-DDTHH:MM:SS.SSSZ</code> 
     */
     private ?string $complaintDate = null;
     
@@ -53,7 +53,7 @@ class AddComplaintRequestData implements AdditionalDataHolder, Parsable
     private ?ComplaintTypeEnum $complaintType = null;
     
     /**
-     * @var int|null $preferenceId The unique identifier of the address associated with the complaint.<br><br>This field is required if the complain being filed is associated with a specific address.
+     * @var int|null $preferenceId The unique identifier of the address associated with the complaint.<br><br>This field is required if the complaint being filed is associated with a specific address.
     */
     private ?int $preferenceId = null;
     
@@ -95,7 +95,7 @@ class AddComplaintRequestData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the complaintDate property value. The date in which the issue associated with the complaint occurred.<br><br><b>Format:</b> <code>YYYY-MM-DDTHH:MM:SS.SSSZ</code> 
+     * Gets the complaintDate property value. The date on which the issue associated with the complaint occurred.<br><br><b>Format:</b> <code>YYYY-MM-DDTHH:MM:SS.SSSZ</code> 
      * @return string|null
     */
     public function getComplaintDate(): ?string {
@@ -142,7 +142,7 @@ class AddComplaintRequestData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the preferenceId property value. The unique identifier of the address associated with the complaint.<br><br>This field is required if the complain being filed is associated with a specific address.
+     * Gets the preferenceId property value. The unique identifier of the address associated with the complaint.<br><br>This field is required if the complaint being filed is associated with a specific address.
      * @return int|null
     */
     public function getPreferenceId(): ?int {
@@ -188,7 +188,7 @@ class AddComplaintRequestData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the complaintDate property value. The date in which the issue associated with the complaint occurred.<br><br><b>Format:</b> <code>YYYY-MM-DDTHH:MM:SS.SSSZ</code> 
+     * Sets the complaintDate property value. The date on which the issue associated with the complaint occurred.<br><br><b>Format:</b> <code>YYYY-MM-DDTHH:MM:SS.SSSZ</code> 
      * @param string|null $value Value to set for the complaintDate property.
     */
     public function setComplaintDate(?string $value): void {
@@ -212,7 +212,7 @@ class AddComplaintRequestData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the preferenceId property value. The unique identifier of the address associated with the complaint.<br><br>This field is required if the complain being filed is associated with a specific address.
+     * Sets the preferenceId property value. The unique identifier of the address associated with the complaint.<br><br>This field is required if the complaint being filed is associated with a specific address.
      * @param int|null $value Value to set for the preferenceId property.
     */
     public function setPreferenceId(?int $value): void {

@@ -52,12 +52,12 @@ class ServiceInfoResponses implements AdditionalDataHolder, Parsable
     private ?string $descriptionZh = null;
     
     /**
-     * @var array<DirectionsResponses>|null $directions This array lists includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipping using the shipping service.
+     * @var array<DirectionsResponses>|null $directions This array includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipped using the shipping service.
     */
     private ?array $directions = null;
     
     /**
-     * @var IncotermEnum|null $incoterm The incoterm information associated with the the shipping service.<br><br><b>Supported values</b>:<ul><li><code>DDP</code></li><li><code>DDU</code></li></ul>
+     * @var IncotermEnum|null $incoterm The incoterm information associated with the shipping service.<br><br><b>Supported values</b>:<ul><li><code>DDP</code></li><li><code>DDU</code></li></ul>
     */
     private ?IncotermEnum $incoterm = null;
     
@@ -97,7 +97,7 @@ class ServiceInfoResponses implements AdditionalDataHolder, Parsable
     private ?string $nameZh = null;
     
     /**
-     * @var string|null $shippingServiceId The unique identifier of the shipping service being retrieved.<br><br>This value can be input in the <a href="/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid">shippingServiceId</a> field when creating a package through the the <b>createPackage</b> method.
+     * @var string|null $shippingServiceId The unique identifier of the shipping service being retrieved.<br><br>This value can be input in the <a href="/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid">shippingServiceId</a> field when creating a package through the <b>createPackage</b> method.
     */
     private ?string $shippingServiceId = null;
     
@@ -158,7 +158,7 @@ class ServiceInfoResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the directions property value. This array lists includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipping using the shipping service.
+     * Gets the directions property value. This array includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipped using the shipping service.
      * @return array<DirectionsResponses>|null
     */
     public function getDirections(): ?array {
@@ -190,7 +190,7 @@ class ServiceInfoResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the incoterm property value. The incoterm information associated with the the shipping service.<br><br><b>Supported values</b>:<ul><li><code>DDP</code></li><li><code>DDU</code></li></ul>
+     * Gets the incoterm property value. The incoterm information associated with the shipping service.<br><br><b>Supported values</b>:<ul><li><code>DDP</code></li><li><code>DDU</code></li></ul>
      * @return IncotermEnum|null
     */
     public function getIncoterm(): ?IncotermEnum {
@@ -254,7 +254,7 @@ class ServiceInfoResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the shippingServiceId property value. The unique identifier of the shipping service being retrieved.<br><br>This value can be input in the <a href="/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid">shippingServiceId</a> field when creating a package through the the <b>createPackage</b> method.
+     * Gets the shippingServiceId property value. The unique identifier of the shipping service being retrieved.<br><br>This value can be input in the <a href="/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid">shippingServiceId</a> field when creating a package through the <b>createPackage</b> method.
      * @return string|null
     */
     public function getShippingServiceId(): ?string {
@@ -324,7 +324,7 @@ class ServiceInfoResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the directions property value. This array lists includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipping using the shipping service.
+     * Sets the directions property value. This array includes all Ship From/Ship To combinations that the service supports. It also includes the type of batteries that may be shipped using the shipping service.
      * @param array<DirectionsResponses>|null $value Value to set for the directions property.
     */
     public function setDirections(?array $value): void {
@@ -332,7 +332,7 @@ class ServiceInfoResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the incoterm property value. The incoterm information associated with the the shipping service.<br><br><b>Supported values</b>:<ul><li><code>DDP</code></li><li><code>DDU</code></li></ul>
+     * Sets the incoterm property value. The incoterm information associated with the shipping service.<br><br><b>Supported values</b>:<ul><li><code>DDP</code></li><li><code>DDU</code></li></ul>
      * @param IncotermEnum|null $value Value to set for the incoterm property.
     */
     public function setIncoterm(?IncotermEnum $value): void {
@@ -396,7 +396,7 @@ class ServiceInfoResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the shippingServiceId property value. The unique identifier of the shipping service being retrieved.<br><br>This value can be input in the <a href="/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid">shippingServiceId</a> field when creating a package through the the <b>createPackage</b> method.
+     * Sets the shippingServiceId property value. The unique identifier of the shipping service being retrieved.<br><br>This value can be input in the <a href="/develop/api/sell/edelivery_international_shipping_api#sell-edelivery_international_shipping_api-package-createpackage.packageinforequest.shippingserviceid">shippingServiceId</a> field when creating a package through the <b>createPackage</b> method.
      * @param string|null $value Value to set for the shippingServiceId property.
     */
     public function setShippingServiceId(?string $value): void {

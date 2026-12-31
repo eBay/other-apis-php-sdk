@@ -42,7 +42,7 @@ class CancelPackagesResponsesData implements AdditionalDataHolder, Parsable
     private ?string $packageId = null;
     
     /**
-     * @var string|null $resultCode The result code detailing the results cancelation process.<br><br>For example, a result code of <code>200</code> indicates that the call was a success and the package and tracking number were canceled.
+     * @var string|null $resultCode The result code detailing the results of the cancelation process.<br><br>For example, a result code of <code>200</code> indicates that the call was a success and the package and tracking number were canceled.
     */
     private ?string $resultCode = null;
     
@@ -100,7 +100,7 @@ class CancelPackagesResponsesData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the resultCode property value. The result code detailing the results cancelation process.<br><br>For example, a result code of <code>200</code> indicates that the call was a success and the package and tracking number were canceled.
+     * Gets the resultCode property value. The result code detailing the results of the cancelation process.<br><br>For example, a result code of <code>200</code> indicates that the call was a success and the package and tracking number were canceled.
      * @return string|null
     */
     public function getResultCode(): ?string {
@@ -143,7 +143,7 @@ class CancelPackagesResponsesData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the resultCode property value. The result code detailing the results cancelation process.<br><br>For example, a result code of <code>200</code> indicates that the call was a success and the package and tracking number were canceled.
+     * Sets the resultCode property value. The result code detailing the results of the cancelation process.<br><br>For example, a result code of <code>200</code> indicates that the call was a success and the package and tracking number were canceled.
      * @param string|null $value Value to set for the resultCode property.
     */
     public function setResultCode(?string $value): void {

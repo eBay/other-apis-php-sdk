@@ -32,7 +32,7 @@ class BundleLabelResponseData implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $base64Str The base 64 string value for the bundle label.<br><br>This string value can be converted into a PDF file.
+     * @var string|null $base64Str The base64 string value for the bundle label.<br><br>This string value can be converted into a PDF file.
     */
     private ?string $base64Str = null;
     
@@ -61,7 +61,7 @@ class BundleLabelResponseData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the base64Str property value. The base 64 string value for the bundle label.<br><br>This string value can be converted into a PDF file.
+     * Gets the base64Str property value. The base64 string value for the bundle label.<br><br>This string value can be converted into a PDF file.
      * @return string|null
     */
     public function getBase64Str(): ?string {
@@ -97,7 +97,7 @@ class BundleLabelResponseData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the base64Str property value. The base 64 string value for the bundle label.<br><br>This string value can be converted into a PDF file.
+     * Sets the base64Str property value. The base64 string value for the bundle label.<br><br>This string value can be converted into a PDF file.
      * @param string|null $value Value to set for the base64Str property.
     */
     public function setBase64Str(?string $value): void {

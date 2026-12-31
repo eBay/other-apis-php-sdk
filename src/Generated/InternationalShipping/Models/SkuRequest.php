@@ -107,7 +107,7 @@ class SkuRequest implements AdditionalDataHolder, Parsable
     private ?string $skuNumber = null;
     
     /**
-     * @var string|null $tariffCode The Harmonized System code for custom declaration. This value declares the category of the item..
+     * @var string|null $tariffCode The Harmonized System code for customs declaration. This value declares the category of the item.
     */
     private ?string $tariffCode = null;
     
@@ -294,7 +294,7 @@ class SkuRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the tariffCode property value. The Harmonized System code for custom declaration. This value declares the category of the item..
+     * Gets the tariffCode property value. The Harmonized System code for customs declaration. This value declares the category of the item.
      * @return string|null
     */
     public function getTariffCode(): ?string {
@@ -472,7 +472,7 @@ class SkuRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the tariffCode property value. The Harmonized System code for custom declaration. This value declares the category of the item..
+     * Sets the tariffCode property value. The Harmonized System code for customs declaration. This value declares the category of the item.
      * @param string|null $value Value to set for the tariffCode property.
     */
     public function setTariffCode(?string $value): void {

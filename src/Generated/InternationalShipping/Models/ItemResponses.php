@@ -87,7 +87,7 @@ class ItemResponses implements AdditionalDataHolder, Parsable
     private ?string $orderLineItem = null;
     
     /**
-     * @var string|null $paymentDate The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Universal Coordinated Time (UTC) clock.
+     * @var string|null $paymentDate The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Coordinated Universal Time (UTC) clock.
     */
     private ?string $paymentDate = null;
     
@@ -280,7 +280,7 @@ class ItemResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the paymentDate property value. The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Universal Coordinated Time (UTC) clock.
+     * Gets the paymentDate property value. The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Coordinated Universal Time (UTC) clock.
      * @return string|null
     */
     public function getPaymentDate(): ?string {
@@ -485,7 +485,7 @@ class ItemResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the paymentDate property value. The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Universal Coordinated Time (UTC) clock.
+     * Sets the paymentDate property value. The date and time that the payment was received by the seller. This timestamp is returned in ISO 8601 format, which uses the 24-hour Coordinated Universal Time (UTC) clock.
      * @param string|null $value Value to set for the paymentDate property.
     */
     public function setPaymentDate(?string $value): void {

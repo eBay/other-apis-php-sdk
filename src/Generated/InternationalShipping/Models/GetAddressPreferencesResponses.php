@@ -112,7 +112,7 @@ class GetAddressPreferencesResponses implements AdditionalDataHolder, Parsable
     private ?string $street2 = null;
     
     /**
-     * @var string|null $street3 The third line of the street address of address.<br><br><span class="tablenote"><b>Note:</b> This field is always returned, but will show as null or have an empty value if not defined/applicable.</span>
+     * @var string|null $street3 The third line of the street address of the address.<br><br><span class="tablenote"><b>Note:</b> This field is always returned, but will show as null or have an empty value if not defined/applicable.</span>
     */
     private ?string $street3 = null;
     
@@ -302,7 +302,7 @@ class GetAddressPreferencesResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the street3 property value. The third line of the street address of address.<br><br><span class="tablenote"><b>Note:</b> This field is always returned, but will show as null or have an empty value if not defined/applicable.</span>
+     * Gets the street3 property value. The third line of the street address of the address.<br><br><span class="tablenote"><b>Note:</b> This field is always returned, but will show as null or have an empty value if not defined/applicable.</span>
      * @return string|null
     */
     public function getStreet3(): ?string {
@@ -480,7 +480,7 @@ class GetAddressPreferencesResponses implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the street3 property value. The third line of the street address of address.<br><br><span class="tablenote"><b>Note:</b> This field is always returned, but will show as null or have an empty value if not defined/applicable.</span>
+     * Sets the street3 property value. The third line of the street address of the address.<br><br><span class="tablenote"><b>Note:</b> This field is always returned, but will show as null or have an empty value if not defined/applicable.</span>
      * @param string|null $value Value to set for the street3 property.
     */
     public function setStreet3(?string $value): void {

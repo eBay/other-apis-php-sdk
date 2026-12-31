@@ -92,7 +92,7 @@ class CreateAddressPreferenceRequestData implements AdditionalDataHolder, Parsab
     private ?string $street3 = null;
     
     /**
-     * @var AddressTypeEnum|null $type The address type of the address being created.<br><br><b>Valid values</b>:<ul><li><code>SHIP_FROM_ADDRESS</code></li><li><code>RETURN_ADRESS</code></li></ul>
+     * @var AddressTypeEnum|null $type The address type of the address being created.<br><br><b>Valid values</b>:<ul><li><code>SHIP_FROM_ADDRESS</code></li><li><code>RETURN_ADDRESS</code></li></ul>
     */
     private ?AddressTypeEnum $type = null;
     
@@ -240,7 +240,7 @@ class CreateAddressPreferenceRequestData implements AdditionalDataHolder, Parsab
     }
 
     /**
-     * Gets the type property value. The address type of the address being created.<br><br><b>Valid values</b>:<ul><li><code>SHIP_FROM_ADDRESS</code></li><li><code>RETURN_ADRESS</code></li></ul>
+     * Gets the type property value. The address type of the address being created.<br><br><b>Valid values</b>:<ul><li><code>SHIP_FROM_ADDRESS</code></li><li><code>RETURN_ADDRESS</code></li></ul>
      * @return AddressTypeEnum|null
     */
     public function getType(): ?AddressTypeEnum {
@@ -373,7 +373,7 @@ class CreateAddressPreferenceRequestData implements AdditionalDataHolder, Parsab
     }
 
     /**
-     * Sets the type property value. The address type of the address being created.<br><br><b>Valid values</b>:<ul><li><code>SHIP_FROM_ADDRESS</code></li><li><code>RETURN_ADRESS</code></li></ul>
+     * Sets the type property value. The address type of the address being created.<br><br><b>Valid values</b>:<ul><li><code>SHIP_FROM_ADDRESS</code></li><li><code>RETURN_ADDRESS</code></li></ul>
      * @param AddressTypeEnum|null $value Value to set for the type property.
     */
     public function setType(?AddressTypeEnum $value): void {

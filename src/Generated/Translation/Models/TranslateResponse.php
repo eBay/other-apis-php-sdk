@@ -42,7 +42,7 @@ class TranslateResponse implements AdditionalDataHolder, Parsable
     private ?LanguageEnum $to = null;
     
     /**
-     * @var array<Translation>|null $translations An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings are expected in the future.
+     * @var array<Translation>|null $translations An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings is expected in the future.
     */
     private ?array $translations = null;
     
@@ -100,7 +100,7 @@ class TranslateResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the translations property value. An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings are expected in the future.
+     * Gets the translations property value. An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings is expected in the future.
      * @return array<Translation>|null
     */
     public function getTranslations(): ?array {
@@ -143,7 +143,7 @@ class TranslateResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the translations property value. An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings are expected in the future.
+     * Sets the translations property value. An array showing the input and translated text. Only one input string can be translated at this time. Support for multiple continuous text strings is expected in the future.
      * @param array<Translation>|null $value Value to set for the translations property.
     */
     public function setTranslations(?array $value): void {

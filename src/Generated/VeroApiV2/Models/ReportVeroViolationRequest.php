@@ -37,7 +37,7 @@ class ReportVeroViolationRequest implements AdditionalDataHolder, Parsable
     private ?string $contactEmail = null;
     
     /**
-     * @var string|null $reporterId The unique identifier associated with the reporter's VeRO account.<br><br>This value is the username assigned to the rights owner or authorized representative submitting the report. This identifier is used to authenticate the submission and associate it with the correct VeRO account.
+     * @var string|null $reporterId The VeRO Portal username of the reporter submitting the report. This is the username (an email address) the reporter uses to log in to the VeRO Portal.<br><br>The reporter must be an active, approved VeRO Portal user with API reporting enabled and authorized for the <b>rightsOwnerId</b>. This field identifies the reporter; it does not replace OAuth authentication.
     */
     private ?string $reporterId = null;
     
@@ -52,7 +52,7 @@ class ReportVeroViolationRequest implements AdditionalDataHolder, Parsable
     private ?array $reportViolations = null;
     
     /**
-     * @var string|null $rightsOwnerId The unique identifier assigned to a Rights Owner within the VeRO Portal.<br><br> This ID identifies the Rights Owner whose intellectual property rights are the subject of the report. Reporters submitting on behalf of a Rights Owner, including authorized representatives and third-party agents, must provide the correct Rights Owner ID. The Rights Owner ID can be found in the VeRO Portal.
+     * @var string|null $rightsOwnerId The API Rights Owner ID of the rights owner whose intellectual property is the subject of the report, in the form <code>A-</code> followed by 9 digits.<br><br>In the VeRO Portal, go to Settings &gt; Relationship to find the API Rights Owner ID for each rights owner you are authorized to report for.<br><br>Agents and third-party reporters must send the ID of the rights owner they are reporting for, not their own. A reporter can be authorized for more than one rights owner, and each <b>reporterId</b> and <b>rightsOwnerId</b> pair is checked for authorization.
     */
     private ?string $rightsOwnerId = null;
     
@@ -104,7 +104,7 @@ class ReportVeroViolationRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the reporterId property value. The unique identifier associated with the reporter's VeRO account.<br><br>This value is the username assigned to the rights owner or authorized representative submitting the report. This identifier is used to authenticate the submission and associate it with the correct VeRO account.
+     * Gets the reporterId property value. The VeRO Portal username of the reporter submitting the report. This is the username (an email address) the reporter uses to log in to the VeRO Portal.<br><br>The reporter must be an active, approved VeRO Portal user with API reporting enabled and authorized for the <b>rightsOwnerId</b>. This field identifies the reporter; it does not replace OAuth authentication.
      * @return string|null
     */
     public function getReporterId(): ?string {
@@ -128,7 +128,7 @@ class ReportVeroViolationRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the rightsOwnerId property value. The unique identifier assigned to a Rights Owner within the VeRO Portal.<br><br> This ID identifies the Rights Owner whose intellectual property rights are the subject of the report. Reporters submitting on behalf of a Rights Owner, including authorized representatives and third-party agents, must provide the correct Rights Owner ID. The Rights Owner ID can be found in the VeRO Portal.
+     * Gets the rightsOwnerId property value. The API Rights Owner ID of the rights owner whose intellectual property is the subject of the report, in the form <code>A-</code> followed by 9 digits.<br><br>In the VeRO Portal, go to Settings &gt; Relationship to find the API Rights Owner ID for each rights owner you are authorized to report for.<br><br>Agents and third-party reporters must send the ID of the rights owner they are reporting for, not their own. A reporter can be authorized for more than one rights owner, and each <b>reporterId</b> and <b>rightsOwnerId</b> pair is checked for authorization.
      * @return string|null
     */
     public function getRightsOwnerId(): ?string {
@@ -165,7 +165,7 @@ class ReportVeroViolationRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the reporterId property value. The unique identifier associated with the reporter's VeRO account.<br><br>This value is the username assigned to the rights owner or authorized representative submitting the report. This identifier is used to authenticate the submission and associate it with the correct VeRO account.
+     * Sets the reporterId property value. The VeRO Portal username of the reporter submitting the report. This is the username (an email address) the reporter uses to log in to the VeRO Portal.<br><br>The reporter must be an active, approved VeRO Portal user with API reporting enabled and authorized for the <b>rightsOwnerId</b>. This field identifies the reporter; it does not replace OAuth authentication.
      * @param string|null $value Value to set for the reporterId property.
     */
     public function setReporterId(?string $value): void {
@@ -189,7 +189,7 @@ class ReportVeroViolationRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the rightsOwnerId property value. The unique identifier assigned to a Rights Owner within the VeRO Portal.<br><br> This ID identifies the Rights Owner whose intellectual property rights are the subject of the report. Reporters submitting on behalf of a Rights Owner, including authorized representatives and third-party agents, must provide the correct Rights Owner ID. The Rights Owner ID can be found in the VeRO Portal.
+     * Sets the rightsOwnerId property value. The API Rights Owner ID of the rights owner whose intellectual property is the subject of the report, in the form <code>A-</code> followed by 9 digits.<br><br>In the VeRO Portal, go to Settings &gt; Relationship to find the API Rights Owner ID for each rights owner you are authorized to report for.<br><br>Agents and third-party reporters must send the ID of the rights owner they are reporting for, not their own. A reporter can be authorized for more than one rights owner, and each <b>reporterId</b> and <b>rightsOwnerId</b> pair is checked for authorization.
      * @param string|null $value Value to set for the rightsOwnerId property.
     */
     public function setRightsOwnerId(?string $value): void {
