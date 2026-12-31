@@ -42,7 +42,7 @@ class ShipToAddressRequestData implements AdditionalDataHolder, Parsable
     private ?string $company = null;
     
     /**
-     * @var string|null $contact The name of the contact person associated with the the ship-to address.
+     * @var string|null $contact The name of the contact person associated with the ship-to address.
     */
     private ?string $contact = null;
     
@@ -132,7 +132,7 @@ class ShipToAddressRequestData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the contact property value. The name of the contact person associated with the the ship-to address.
+     * Gets the contact property value. The name of the contact person associated with the ship-to address.
      * @return string|null
     */
     public function getContact(): ?string {
@@ -278,7 +278,7 @@ class ShipToAddressRequestData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the contact property value. The name of the contact person associated with the the ship-to address.
+     * Sets the contact property value. The name of the contact person associated with the ship-to address.
      * @param string|null $value Value to set for the contact property.
     */
     public function setContact(?string $value): void {

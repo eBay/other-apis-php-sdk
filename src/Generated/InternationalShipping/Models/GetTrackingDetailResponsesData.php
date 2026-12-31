@@ -62,7 +62,7 @@ class GetTrackingDetailResponsesData implements AdditionalDataHolder, Parsable
     private ?string $eventPostalCode = null;
     
     /**
-     * @var string|null $eventTime This timestamp the time and date the tracking event occurred.
+     * @var string|null $eventTime This timestamp indicates the time and date the tracking event occurred.
     */
     private ?string $eventTime = null;
     
@@ -154,7 +154,7 @@ class GetTrackingDetailResponsesData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the eventTime property value. This timestamp the time and date the tracking event occurred.
+     * Gets the eventTime property value. This timestamp indicates the time and date the tracking event occurred.
      * @return string|null
     */
     public function getEventTime(): ?string {
@@ -280,7 +280,7 @@ class GetTrackingDetailResponsesData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the eventTime property value. This timestamp the time and date the tracking event occurred.
+     * Sets the eventTime property value. This timestamp indicates the time and date the tracking event occurred.
      * @param string|null $value Value to set for the eventTime property.
     */
     public function setEventTime(?string $value): void {

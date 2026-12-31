@@ -32,7 +32,7 @@ class GetLabelListResponsesData implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $base64Str The base 64 string value for a shipping label.<br><br>This string value can be converted to a PDF file.
+     * @var string|null $base64Str The base64 string value for a shipping label.<br><br>This string value can be converted to a PDF file.
     */
     private ?string $base64Str = null;
     
@@ -76,7 +76,7 @@ class GetLabelListResponsesData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the base64Str property value. The base 64 string value for a shipping label.<br><br>This string value can be converted to a PDF file.
+     * Gets the base64Str property value. The base64 string value for a shipping label.<br><br>This string value can be converted to a PDF file.
      * @return string|null
     */
     public function getBase64Str(): ?string {
@@ -142,7 +142,7 @@ class GetLabelListResponsesData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the base64Str property value. The base 64 string value for a shipping label.<br><br>This string value can be converted to a PDF file.
+     * Sets the base64Str property value. The base64 string value for a shipping label.<br><br>This string value can be converted to a PDF file.
      * @param string|null $value Value to set for the base64Str property.
     */
     public function setBase64Str(?string $value): void {

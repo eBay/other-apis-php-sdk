@@ -57,7 +57,7 @@ class GetCpscProfilesResponse implements AdditionalDataHolder, Parsable
     private ?string $prev = null;
     
     /**
-     * @var array<CpscProfile>|null $profiles This array returns information about each CPSC profiles associated with the seller's eDIS account, including the name, identifier, and type of the profile.
+     * @var array<CpscProfile>|null $profiles This array returns information about each CPSC profile associated with the seller's eDIS account, including the name, identifier, and type of the profile.
     */
     private ?array $profiles = null;
     
@@ -148,7 +148,7 @@ class GetCpscProfilesResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the profiles property value. This array returns information about each CPSC profiles associated with the seller's eDIS account, including the name, identifier, and type of the profile.
+     * Gets the profiles property value. This array returns information about each CPSC profile associated with the seller's eDIS account, including the name, identifier, and type of the profile.
      * @return array<CpscProfile>|null
     */
     public function getProfiles(): ?array {
@@ -227,7 +227,7 @@ class GetCpscProfilesResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the profiles property value. This array returns information about each CPSC profiles associated with the seller's eDIS account, including the name, identifier, and type of the profile.
+     * Sets the profiles property value. This array returns information about each CPSC profile associated with the seller's eDIS account, including the name, identifier, and type of the profile.
      * @param array<CpscProfile>|null $value Value to set for the profiles property.
     */
     public function setProfiles(?array $value): void {

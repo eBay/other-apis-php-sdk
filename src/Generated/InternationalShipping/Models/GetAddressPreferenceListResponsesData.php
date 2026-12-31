@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type defines the list of addresses associated with a eDIS account.
+ * This type defines the list of addresses associated with an eDIS account.
 */
 class GetAddressPreferenceListResponsesData implements AdditionalDataHolder, Parsable 
 {

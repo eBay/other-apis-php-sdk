@@ -47,7 +47,7 @@ class Address implements AdditionalDataHolder, Parsable
     private ?string $city = null;
     
     /**
-     * @var CountryCodeEnum|null $country The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard of the country of the address.
+     * @var CountryCodeEnum|null $country The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard code of the country of the address.
     */
     private ?CountryCodeEnum $country = null;
     
@@ -115,7 +115,7 @@ class Address implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the country property value. The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard of the country of the address.
+     * Gets the country property value. The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard code of the country of the address.
      * @return CountryCodeEnum|null
     */
     public function getCountry(): ?CountryCodeEnum {
@@ -211,7 +211,7 @@ class Address implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the country property value. The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard of the country of the address.
+     * Sets the country property value. The two-letter <a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a> standard code of the country of the address.
      * @param CountryCodeEnum|null $value Value to set for the country property.
     */
     public function setCountry(?CountryCodeEnum $value): void {

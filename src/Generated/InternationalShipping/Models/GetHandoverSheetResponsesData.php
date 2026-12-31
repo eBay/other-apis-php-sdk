@@ -32,7 +32,7 @@ class GetHandoverSheetResponsesData implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $base64Str The base 64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
+     * @var string|null $base64Str The base64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
     */
     private ?string $base64Str = null;
     
@@ -61,7 +61,7 @@ class GetHandoverSheetResponsesData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the base64Str property value. The base 64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
+     * Gets the base64Str property value. The base64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
      * @return string|null
     */
     public function getBase64Str(): ?string {
@@ -97,7 +97,7 @@ class GetHandoverSheetResponsesData implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the base64Str property value. The base 64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
+     * Sets the base64Str property value. The base64 string value for a handover sheet. This string can be converted to a PDF file once it has been retrieved.
      * @param string|null $value Value to set for the base64Str property.
     */
     public function setBase64Str(?string $value): void {

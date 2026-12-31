@@ -92,7 +92,7 @@ class PackageInfoRequest implements AdditionalDataHolder, Parsable
     private ?string $shippingServiceId = null;
     
     /**
-     * @var ShipToAddressRequestData|null $shipToAddress This container specifies the address details of the address ship-to address.
+     * @var ShipToAddressRequestData|null $shipToAddress This container specifies the address details of the ship-to address.
     */
     private ?ShipToAddressRequestData $shipToAddress = null;
     
@@ -252,7 +252,7 @@ class PackageInfoRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the shipToAddress property value. This container specifies the address details of the address ship-to address.
+     * Gets the shipToAddress property value. This container specifies the address details of the ship-to address.
      * @return ShipToAddressRequestData|null
     */
     public function getShipToAddress(): ?ShipToAddressRequestData {
@@ -403,7 +403,7 @@ class PackageInfoRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the shipToAddress property value. This container specifies the address details of the address ship-to address.
+     * Sets the shipToAddress property value. This container specifies the address details of the ship-to address.
      * @param ShipToAddressRequestData|null $value Value to set for the shipToAddress property.
     */
     public function setShipToAddress(?ShipToAddressRequestData $value): void {
